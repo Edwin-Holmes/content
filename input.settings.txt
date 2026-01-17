@@ -1,0 +1,2 @@
+[Scene]
+IK_Pad_B_CIRCLE=(Action=DialogueExit)
